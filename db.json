@@ -1,0 +1,72 @@
+{
+  "products": [
+    {
+      "id": "ca11",
+      "name": "snack",
+      "description": "chilly",
+      "category": "500kg",
+      "price": "500",
+      "quantity": 4
+    },
+    {
+      "name": "pizza",
+      "description": "sweet and chilly",
+      "category": "large",
+      "price": "200",
+      "quantity": "5",
+      "id": "57d1"
+    },
+    {
+      "id": "b791",
+      "name": "kfc",
+      "description": "wings",
+      "category": "x-large",
+      "price": "105",
+      "quantity": "4"
+    },
+    {
+      "id": "fb52",
+      "name": "pizza",
+      "description": "sweet and chilly",
+      "category": "large",
+      "price": "200",
+      "quantity": "5"
+    }
+  ],
+  "customers": [
+    {
+      "id": "2ddf",
+      "name": "limpho",
+      "email": "dmphwrammeleke@gmail.com",
+      "phone": "57588022",
+      "address": "maseru"
+    },
+    {
+      "id": "281f",
+      "name": "kgosi",
+      "email": "khosinaile@gmail.com",
+      "phone": "63795116",
+      "address": "Mokhotlong"
+    },
+    {
+      "id": "5b95",
+      "name": "kidoo",
+      "email": "kidorammeleke@gmail.com",
+      "phone": "51777567",
+      "address": "BB"
+    }
+  ],
+  "sales": [
+    {
+      "id": "c05f",
+      "productName": "snack",
+      "productId": "ca11",
+      "quantity": 1,
+      "price": "500",
+      "total": "500.00",
+      "amountPaid": 600,
+      "change": 100,
+      "date": "2025-09-12T18:13:20.467Z"
+    }
+  ]
+}
